@@ -1,0 +1,13 @@
+## Interface: 120000
+## Title: LifeBloomer
+## Notes: Tracks your Lifebloom on party/raid members with pandemic glow and drop-off alerts.
+## Author: Ruben
+## Version: 1.0.0
+## SavedVariables: LifeBloomerDB
+
+Defaults.lua
+Core.lua
+Tracker.lua
+Display.lua
+Alert.lua
+Options.lua
